@@ -1,0 +1,37 @@
+var c=document.getElementById("myCanvas");
+var ctx=c.getContext("2d");
+ctx.beginPath();
+ctx.arc(300,225,120,0,2*Math.PI);
+ctx.strokeStyle="black";
+ctx.lineWidth= 5;
+ctx.fillStyle="gold";
+ctx.fill();
+ctx.stroke();
+ctx.beginPath();
+ctx.arc(240,180,60,0,Math.PI);
+ctx.strokeStyle="black";
+ctx.lineWidth= 5;
+ctx.fillStyle="black";
+ctx.fill();
+ctx.stroke();
+ctx.beginPath();
+ctx.arc(360,180,60,0,Math.PI);
+ctx.strokeStyle="black";
+ctx.lineWidth= 5;
+ctx.fillStyle="black";
+ctx.fill();
+ctx.stroke();
+ctx.beginPath();
+ctx.arc(300,280,20,Math.PI/6,5*Math.PI/6);
+ctx.strokeStyle="black";
+ctx.lineWidth= 7;
+ctx.stroke();
+ctx.beginPath();
+ctx.moveTo(177, 175);
+ctx.lineTo(423, 175);
+ctx.lineWidth= 10;
+ctx.stroke();
+ctx.font="30px TimesNewRoman";
+ctx.fillText("Therunan T - 26019307",160,400);
+
+
